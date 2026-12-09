@@ -1,5 +1,5 @@
 {% set name = "ozzy-pic" %}
-{% set version = "2.1.8" %}
+{% set version = "2.2.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ozzy_pic-{{ version }}.tar.gz
-  sha256: d43fbd21b64f23bd1aa14a8dc50d784ee638185022cbda1d464977ce75f0d59f
+  sha256: b3585accfe9b30af06f45df70be7a73c60fab9a68ab1421df36eb17ee19c7382
 
 build:
   noarch: python
